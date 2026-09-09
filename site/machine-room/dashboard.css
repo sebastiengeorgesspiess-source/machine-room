@@ -1,0 +1,22 @@
+.dashboard-trends{margin:24px 0;padding:24px;border:1px solid #294454;background:#0a1520}
+.dashboard-trends h3{margin:0 0 8px;font-size:1.45rem;color:#e5f3fa}
+.dashboard-tools{display:flex;flex-wrap:wrap;gap:18px;margin:18px 0}
+.dashboard-tools label{display:grid;gap:6px;font-size:1rem}
+.dashboard-tools select{font-size:1rem;min-height:44px;background:#101e2b;color:#e5f3fa;border:1px solid #496274;padding:8px}
+.dashboard-scroll{overflow-x:auto;max-width:100%}
+#trend-chart svg{display:block;min-width:720px;width:100%;height:auto;max-height:340px}
+#trend-chart .trend-mobile{display:none}
+#trend-chart text{fill:#c6d9e5;font:14px sans-serif}
+.trend-legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0;font-size:1rem}
+.trend-legend i{display:inline-block;width:16px;height:4px;margin-right:8px;vertical-align:middle}
+.dashboard-trends p,.data-freshness,#changes-content p{font-size:1rem;line-height:1.6;color:#c0d2df}
+.data-freshness{border-left:3px solid #72ddff;padding:8px 14px;margin:12px 0}
+.dashboard-scroll table{border-collapse:collapse;width:100%;font-size:1rem;text-align:left}
+.dashboard-scroll th,.dashboard-scroll td{border-bottom:1px solid #294454;padding:10px 14px;white-space:nowrap}
+.dashboard-trends summary,#changes-content summary{cursor:pointer;padding:12px 0;font-size:1rem}
+#changes{margin:20px 0;border:1px solid #294454;padding:0 20px;background:#0a1520}
+#changes>summary{cursor:pointer;padding:18px 0;font-size:1.1rem;color:#e5f3fa}
+#changes-summary{font-size:1rem;color:#9bb9cd;margin-left:18px}
+.lab-links{display:flex;gap:16px;flex-wrap:wrap;font-size:1.1rem;padding:10px 0}
+@media(max-width:650px){.dashboard-trends{padding:16px}.dashboard-tools label{width:100%}#changes-summary{display:block;margin:6px 0 0}}
+@media(max-width:650px){#trend-chart .trend-desktop{display:none}#trend-chart .trend-mobile{display:block;min-width:0;width:100%;max-height:none}.dashboard-trends{padding:12px}.dashboard-tools select{width:100%;min-width:0}.dashboard-tools label{min-width:0}.trend-legend{gap:8px 14px}}

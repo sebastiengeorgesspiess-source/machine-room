@@ -1,0 +1,26 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'../site/machine-room');
+const source=fs.readFileSync(path.join(root,'dashboard.js'),'utf8');
+const nodes={}; const document={getElementById:id=>nodes[id]||(nodes[id]={value:id==='trend-group'?'country':'10',innerHTML:'',textContent:''})};
+class Clock extends Date { constructor(...args){super(...(args.length?args:['2026-09-09T12:00:00Z']));} }
+const ctx={document,Date:Clock};vm.createContext(ctx);vm.runInContext(source,ctx);
+const models=[{year:2024,date:'2024-01-01',sets:['all'],country:'CH,DE'}, {year:2026,date:'2026-01-01',sets:['all'],country:'CH'}, {year:2027,sets:['all'],country:'DE'}];
+ctx.data={models,meta:{sources:[]}};ctx.options={set:'all',year:2026,filters:{country:'all'},window:'10',group:'total'};ctx.values=(m,f)=>String(m[f]).split(',');
+const result=vm.runInContext('MRDashboard.aggregate(data.models,options,values)',ctx);
+assert.equal(JSON.stringify(result.rows.map(r=>r.total)),'[1,0,1]');
+vm.runInContext('MRDashboard.render(data,options,values)',ctx);
+assert(nodes['trend-chart'].innerHTML.includes('2026 · year to date'));
+assert(nodes['trend-chart'].innerHTML.includes('stroke-dasharray="5 5"'));
+assert(nodes['trend-chart'].innerHTML.includes('trend-mobile'));
+assert(nodes['trend-table'].innerHTML.includes('<table'));
+nodes['trend-group'].value='total';vm.runInContext('MRDashboard.render(data,options,values)',ctx);
+assert(nodes['trend-chart'].innerHTML.includes('fill="url(#trend-partial-mobile)"'));
+ctx.options.year=2025;vm.runInContext('MRDashboard.render(data,options,values)',ctx);
+assert(!nodes['trend-chart'].innerHTML.includes('year to date'));
+ctx.options.filters.country='XX';vm.runInContext('MRDashboard.render(data,options,values)',ctx);
+assert(nodes['trend-chart'].innerHTML.includes('No documented models'));
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);
+assert(html.includes('VERSION 2.4.1'));assert(html.includes('DOWNLOAD BASE DATA JSON'));
+assert(fs.readFileSync(path.join(root,'../assets/global-nav-v1.js'),'utf8').includes("'/machine-room': { version: '2.4.1'"));
+console.log('PASS: year gaps, cutoff, renderer, partial year, mobile, empty state, IDs and versions');

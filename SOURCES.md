@@ -1,0 +1,9 @@
+# Sources and reuse
+
+- **Epoch AI**: [model documentation](https://epoch.ai/data/ai-models-documentation). The derived model records preserve source context; this is a research collection, not every deployed product. Follow the source's attribution requirements and the downloaded metadata.
+- **AI Incident Database**, Responsible AI Collaborative and contributors: [weekly snapshots](https://incidentdatabase.ai/research/snapshots/). The direct import adapts incident metadata under CC BY-SA 4.0 with attribution recorded in `aiid-direct.json`; article text is not reproduced. An included report is not independent confirmation of its allegations.
+- **Historical security registry**: [genai_incidents](https://github.com/emmanuelgjr/genai_incidents). This is a mixed-class archive. Its build date and per-record dates differ; component sources retain their own provenance and rights. Counts cannot be interpreted as a single incidence rate.
+- **IEA**: [Energy and AI (2025)](https://www.iea.org/reports/energy-and-ai) and the [regional electricity chart](https://www.iea.org/data-and-statistics/charts/data-centre-electricity-consumption-by-region-base-case-2020-2030). The 2025 series is CC BY 4.0; preserve attribution and distinguish estimates from projections and publication vintages. Values cover data centres, not AI alone.
+- **Public provider status pages**: source links are returned by the live service. Coverage and availability of machine-readable history differ by provider. The server-side aggregation service is not part of this archive.
+
+The local preview helper obtains already published, derived JSON files from the live dashboard. It does not grant rights beyond those attached to the underlying datasets. Check the downloaded source metadata before redistribution. No raw article archive, third-party imagery, or private operational data is published here.

@@ -1,0 +1,9 @@
+site/machine-room/data/
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+*.log
+*.pem
+*.key
