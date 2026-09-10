@@ -1,5 +1,9 @@
 # The Machine Room · 2.4.1
 
+## 10 September 2026 maintenance update
+
+See [the dated release notes](RELEASE-20260910.md) for the reviewed changes and verification. Zenodo archival updates are pending; existing DOI links identify their older archived versions, not this source update.
+
 An independent, source-linked AI observatory by Sebastien Spiess.
 
 [Live dashboard](https://sebastienspiess.ch/machine-room/) · [Changes](CHANGELOG.md) · [Sources and rights](SOURCES.md)

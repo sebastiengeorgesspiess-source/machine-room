@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="The Machine Room · AI Proliferation & Control Observatory">
 <meta name="twitter:description" content="Interactive, source-linked evidence on AI models, incidents, physical infrastructure and model trends and public service status.">
 <meta name="twitter:image" content="https://sebastienspiess.ch/assets/project-art/post-02-machine-room.webp">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"The Machine Room · AI Proliferation & Control Observatory","url":"https://sebastienspiess.ch/machine-room/","applicationCategory":"ScientificApplication","operatingSystem":"Web","softwareVersion":"2.4.1","isAccessibleForFree":true,"author":{"@type":"Person","name":"Sebastien Spiess"},"description":"Interactive, source-linked evidence on documented AI models, a mixed security and incident corpus, data-centre electricity demand and model trends and public service status."},{"@type":"Dataset","name":"The Machine Room evidence snapshot","description":"Derived research snapshot integrating versioned Epoch AI model datasets, an upstream-reviewed security and incident corpus and source-linked contextual evidence. Source-specific licences and attribution requirements apply.","url":"https://sebastienspiess.ch/machine-room/data/snapshot-v2.json","creator":{"@type":"Person","name":"Sebastien Spiess"},"isBasedOn":["https://epoch.ai/data/ai-models","https://github.com/emmanuelgjr/genai_incidents","https://oecd.ai/en/incidents-methodology","https://www.iea.org/reports/energy-and-ai"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sebastienspiess.ch/"},{"@type":"ListItem","position":2,"name":"Systems","item":"https://sebastienspiess.ch/collections/systems/"},{"@type":"ListItem","position":3,"name":"The Machine Room","item":"https://sebastienspiess.ch/machine-room/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"The Machine Room · AI Proliferation & Control Observatory","url":"https://sebastienspiess.ch/machine-room/","applicationCategory":"ScientificApplication","operatingSystem":"Web","softwareVersion":"2.4.1","isAccessibleForFree":true,"author":{"@type":"Person","name":"Sebastien Spiess"},"description":"Interactive, source-linked evidence on documented AI models, a mixed security and incident corpus, data-centre electricity demand and model trends and public service status."},{"@type":"Dataset","name":"The Machine Room evidence snapshot","description":"Derived evidence snapshot integrating versioned Epoch AI model datasets, an upstream-reviewed security and incident corpus and source-linked contextual evidence. Source-specific licences and attribution requirements apply.","url":"https://sebastienspiess.ch/machine-room/data/snapshot-v2.json","creator":{"@type":"Person","name":"Sebastien Spiess"},"isBasedOn":["https://epoch.ai/data/ai-models","https://github.com/emmanuelgjr/genai_incidents","https://oecd.ai/en/incidents-methodology","https://www.iea.org/reports/energy-and-ai"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sebastienspiess.ch/"},{"@type":"ListItem","position":2,"name":"Systems","item":"https://sebastienspiess.ch/collections/systems/"},{"@type":"ListItem","position":3,"name":"The Machine Room","item":"https://sebastienspiess.ch/machine-room/"}]}]}</script>
 <link rel="stylesheet" href="styles-v16.css">
 <link rel="stylesheet" href="/assets/global-nav-v1.css?v=20260905-8">
 <link rel="stylesheet" href="status-view.css?v=info1"><link rel="stylesheet" href="dashboard.css?v=2.4.1"></head>
@@ -220,7 +220,7 @@
 <p><strong>Reports:</strong> Linked AIID duplicates are merged, but other overlap may remain. Evidence labels follow local rules; “reviewed” describes the source’s process, not our verification.</p>
 <p><strong>Energy:</strong> IEA figures cover all data centres, not just AI. The 2024 figure is an estimate; later values are scenarios, not promises. Training compute is not electricity use, and electricity alone does not measure the full environmental footprint. <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">IEA assumptions</a></p>
 <p><strong>Comparisons and updates:</strong> Test results depend on the task, tools and test setup. More compute does not automatically mean better performance. Downloads record their sources and generation details; reproducing an older result requires the original source files.</p></details></section>
-<section id="governance" class="panel"><p class="eyebrow">04 / RELATED LABS</p><h2>Explore the linked learning tools</h2><div class="lab-links"><a href="/agent-governance/">Agent Governance Lab →</a><a href="/agent-governance/control-lost/">Intelligence, consciousness and autonomy →</a></div></section>
+<section id="governance" class="panel"><p class="eyebrow">04 / RELATED LEARNING</p><h2>Explore AI concepts and controls</h2><div class="lab-links"><a href="/agent-governance/">Agent Governance Lab →</a><a href="/agent-governance/control-lost/">Intelligence, consciousness and autonomy →</a></div></section>
 <section id="evidence" class="panel evidence">
 <div class="head">
 <div>
@@ -229,7 +229,7 @@
 </div>
 <div class="export-actions"><button id="model-export">EXPORT MODEL VIEW CSV</button><button id="download" aria-describedby="base-download-note">DOWNLOAD BASE DATA JSON</button><a class="script-download" href="reproduce/ingest.py" download>BASE DATA SCRIPT</a></div>
 <p id="base-download-note">The base download contains model records and source context, not the complete live dashboard. Security records, direct AIID additions, regional energy data and service reports load separately.</p>
-<details><summary>Additional datasets and scripts</summary><ul><li><a href="data/incidents-reviewed-v2.json">Historical security records</a> + <a href="data/aiid-direct.json">direct AIID records and attribution</a> · <a href="aiid-merge.js">merge rules</a> · <a href="reproduce/aiid_import.py">AIID import script</a></li><li><a href="data/energy-regions.json">Regional electricity data and provenance</a></li><li><a href="data/dashboard-changes.json">Dataset changes and source versions</a> · <a href="reproduce/dashboard_history.py">comparison script</a></li></ul><p>Keep each dataset’s attribution and licence. Provider status is a separate, time-sensitive service feed; it is not included in these research downloads.</p></details>
+<details><summary>Additional datasets and scripts</summary><ul><li><a href="data/incidents-reviewed-v2.json">Historical security records</a> + <a href="data/aiid-direct.json">direct AIID records and attribution</a> · <a href="aiid-merge.js">merge rules</a> · <a href="reproduce/aiid_import.py">AIID import script</a></li><li><a href="data/energy-regions.json">Regional electricity data and provenance</a></li><li><a href="data/dashboard-changes.json">Dataset changes and source versions</a> · <a href="reproduce/dashboard_history.py">comparison script</a></li></ul><p>Keep each dataset’s attribution and licence. Provider status is a separate, time-sensitive service feed; it is not included in these evidence downloads.</p></details>
 </div>
 <p class="plain-language">This registry lets you verify the original sources, licences, retrieval dates and transformations behind the displayed numbers.</p>
 <details class="science-details" id="source-registry"><summary>Open sources, licences and retrieval details</summary><div id="sources" class="sources"></div></details>
@@ -259,7 +259,7 @@
 <link rel="stylesheet" href="science-v23.css?v=20260909-compact2">
 <script src="aiid-merge.js?v=1"></script>
 <script src="dashboard.js?v=2.4.1"></script>
-<script src="app.js?v=2.4.1">
+<script src="app.js?v=2.4.2">
 </script>
 <script src="status-view.js?v=dashboard1"></script><script src="operations-energy.js?v=dashboard1"></script>
 
@@ -267,3 +267,4 @@
 <link rel="stylesheet" href="/assets/interface-readability-v1.css?v=20260907-1">
 </body>
 </html>
+

@@ -1,5 +1,9 @@
 # Changelog
 
+## 10 September 2026 maintenance update
+
+See [the dated release notes](RELEASE-20260910.md) for the reviewed changes and verification. Zenodo archival updates are pending; existing DOI links identify their older archived versions, not this source update.
+
 ## 2.4.1 · 2026-09-09
 
 - Mark the current incomplete year directly in model charts; hatch its total bar and dash the final segment in grouped comparisons.

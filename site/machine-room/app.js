@@ -287,10 +287,11 @@ function loadIncidentRows() {
   if (D.incidents.reviewed) return Promise.resolve(D.incidents.reviewed);
   if (incidentLoad) return incidentLoad;
   $('#incident-coverage').textContent = `Loading ${fmt(D.incidents.reviewed_count)} upstream-reviewed records…`;
-  incidentLoad = fetch(D.incidents.reviewed_path + '?v=2.3.0').then(response => { if (!response.ok) throw Error(response.status); return response.json(); }).then(document => {
+  incidentLoad = fetch(D.incidents.reviewed_path + '?generation=' + encodeURIComponent(D.meta.generated_utc), {cache:'no-store'}).then(response => { if (!response.ok) throw Error(response.status); return response.json(); }).then(document => {
+    if (!Array.isArray(document.records)) throw Error('Invalid evidence records');
+    if (document.generated_utc !== D.meta.generated_utc) throw Error('Snapshot/subset generation mismatch');
     D.incidents.reviewed = document.records;
     D.incidents.archiveLatest = document.records.map(r=>r.date).filter(Boolean).sort().at(-1);
-    if (document.generated_utc !== D.meta.generated_utc) { D.incidents.reviewed = null; throw Error('Snapshot/subset generation mismatch; reload to obtain a consistent pair'); }
     return fetch('data/aiid-direct.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('AIID unavailable');return r.json();}).then(direct=>{
       if(!Array.isArray(direct.records)||!direct.records.length)throw Error('Invalid AIID export');
       direct.records.forEach(row=>{row.source_snapshot=direct.snapshot_date;row.source_retrieved=direct.retrieved_utc;row.attribution=direct.source;});
@@ -304,7 +305,16 @@ function loadIncidentRows() {
     }).catch(()=>{$('#aiid-note').textContent='Direct AIID data unavailable. Only the historical archive is shown; recent coverage is incomplete.';D.incidents.reviewed=document.records;incidents();return document.records;});
   }).catch(error => {
     incidentLoad = null;
-    $('#incident-coverage').textContent = 'The detailed corpus subset could not be loaded. No filtered counts are available until the subset loads.';
+    D.incidents.reviewed = null;
+    const notice = $('#incident-coverage');
+    notice.textContent = error.message.includes('generation mismatch')
+      ? 'The data were updated while this page was open. Reload to use a matching data set. '
+      : 'The evidence records could not be loaded. This is a loading error, not an empty dataset. ';
+    const retry = window.document.createElement('button');
+    retry.type = 'button'; retry.textContent = 'Reload data';
+    retry.onclick = () => window.location.reload();
+    notice.append(retry);
+    console.error('Evidence records could not be loaded:', error);
     throw error;
   });
   return incidentLoad;
@@ -408,7 +418,7 @@ $('#model-export').onclick = exportModels;
 $('#incident-export').onclick = () => loadIncidentRows().then(exportIncidents);
 addEventListener('resize', () => { if (D) { galaxy(); incidentChart(); } });
 
-fetch('data/snapshot-v2.json?v=2.3.0').then(response => { if (!response.ok) throw Error(response.status); return response.json(); }).then(data => { D = data; init(); }).catch(error => { console.error(error); document.body.insertAdjacentHTML('afterbegin', '<div style="padding:15px;background:#641;color:#fff">Evidence snapshot failed to load.</div>'); });
+fetch('data/snapshot-v2.json', {cache:'no-store'}).then(response => { if (!response.ok) throw Error(response.status); return response.json(); }).then(data => { D = data; init(); }).catch(error => { console.error(error); document.body.insertAdjacentHTML('afterbegin', '<div style="padding:15px;background:#641;color:#fff">Evidence snapshot failed to load. Please reload this page to try again.</div>'); });
 
 const providerEscape = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
 async function initProviderOperations() {
