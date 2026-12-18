@@ -1,5 +1,19 @@
 # The Machine Room · 2.4.1
 
+## How should provider observations be compared?
+
+The provider view records observations at their sampling times. The model dashboard groups entries by year. A missing calendar year and a partial current year both need to remain visible when interpreting the trend.
+
+[Open the related dashboard or methods page](https://sebastienspiess.ch/machine-room/providers/)
+
+### Local check · 18 December 2026
+
+From the repository root, use Node.js to check year gaps, input order, the reporting cutoff and empty filter results using fixed examples.
+
+~~~sh
+node tests/dashboard.cjs
+~~~
+
 ## 10 September 2026 maintenance update
 
 See [the dated release notes](RELEASE-20260910.md) for the reviewed changes and verification. Zenodo archival updates are pending; existing DOI links identify their older archived versions, not this source update.
