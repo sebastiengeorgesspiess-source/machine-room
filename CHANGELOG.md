@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 · Browser interface
+
+Switch between six topics, compare two models side by side, and see which measurements are available for both. See [the integration notes](interface/README.md) for the required data and a manual check. Earlier release files remain in place.
+
 ## 10 September 2026 maintenance update
 
 See [the dated release notes](RELEASE-20260910.md) for the reviewed changes and verification. Zenodo archival updates are pending; existing DOI links identify their older archived versions, not this source update.

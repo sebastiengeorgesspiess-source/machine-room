@@ -1,0 +1,271 @@
+<!doctype html>
+<html data-orbit="dashboard" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Machine Room · AI Proliferation & Control Observatory</title>
+<meta name="description" content="Interactive, source-linked evidence on documented AI models, a mixed security and incident corpus, data-centre electricity demand and model trends and public service status.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Sebastien Spiess">
+<link rel="canonical" href="https://sebastienspiess.ch/machine-room/">
+<link rel="alternate" hreflang="en" href="https://sebastienspiess.ch/machine-room/">
+<link rel="alternate" hreflang="x-default" href="https://sebastienspiess.ch/machine-room/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sebastienspiess.ch/machine-room/">
+<meta property="og:title" content="The Machine Room">
+<meta property="og:description" content="Explore documented models, reported incidents, public service status and data-centre energy demand.">
+
+<meta property="og:image:alt" content="Editorial illustration for The Machine Room AI Proliferation and Control Observatory">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Machine Room · AI Proliferation & Control Observatory">
+<meta name="twitter:description" content="Interactive, source-linked evidence on AI models, incidents, physical infrastructure and model trends and public service status.">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"The Machine Room · AI Proliferation & Control Observatory","url":"https://sebastienspiess.ch/machine-room/","applicationCategory":"ScientificApplication","operatingSystem":"Web","softwareVersion":"2.4.1","isAccessibleForFree":true,"author":{"@type":"Person","name":"Sebastien Spiess"},"description":"Interactive, source-linked evidence on documented AI models, a mixed security and incident corpus, data-centre electricity demand and model trends and public service status."},{"@type":"Dataset","name":"The Machine Room evidence snapshot","description":"Derived evidence snapshot integrating versioned Epoch AI model datasets, an upstream-reviewed security and incident corpus and source-linked contextual evidence. Source-specific licences and attribution requirements apply.","url":"https://sebastienspiess.ch/machine-room/data/snapshot-v2.json","creator":{"@type":"Person","name":"Sebastien Spiess"},"isBasedOn":["https://epoch.ai/data/ai-models","https://github.com/emmanuelgjr/genai_incidents","https://oecd.ai/en/incidents-methodology","https://www.iea.org/reports/energy-and-ai"],"license":{"@type":"CreativeWork","name":"machine-room: source-specific data reuse terms, version 2026-10-27","url":"https://sebastienspiess.ch/data-licenses/2026-10-27/#machine-room"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sebastienspiess.ch/"},{"@type":"ListItem","position":2,"name":"Systems","item":"https://sebastienspiess.ch/collections/systems/"},{"@type":"ListItem","position":3,"name":"The Machine Room","item":"https://sebastienspiess.ch/machine-room/"}]}]}</script>
+<link rel="stylesheet" href="styles-v16.css">
+<link rel="stylesheet" href="/assets/global-nav-v1.css?v=mobile-20261016-3">
+<link rel="stylesheet" href="status-view.css?v=info1"><link rel="stylesheet" href="dashboard.css?v=2.4.1"><link rel="stylesheet" href="/assets/orbit-pages-00e06170eaad.css"><link rel="stylesheet" href="/assets/orbit-access-0efd4e3335609f.css"><link rel="stylesheet" href="/assets/readability-6ed22485951d.css"><link rel="stylesheet" href="/assets/orbit-desks-4957cc908def.css"></head>
+<body data-observatory="machine">
+<div class="scan">
+</div>
+<header>
+<a class="brand" href="/">
+<i>
+</i>SEBASTIEN SPIESS</a>
+<nav>
+<a href="/">NETWORK</a>
+<a href="#proliferation">PROLIFERATION</a>
+<a href="#incidents">INCIDENTS</a>
+<a href="#governance">GOVERNANCE LAB</a>
+<a href="#evidence">EVIDENCE</a>
+</nav>
+</header>
+<main>
+<section id="overview" class="hero">
+<div>
+<p class="eyebrow">SYSTEM 08 / AI DATA · TRENDS · INFRASTRUCTURE</p>
+<h1>THE<br>
+<em>MACHINE ROOM</em>
+</h1>
+<p class="lead">Explore documented AI models, reported incidents, service status and data-centre electricity demand. Compare the data and see what changed.</p>
+<div class="hero-actions">
+<a href="#proliferation">ENTER THE SYSTEM ↓</a>
+<button id="copy-view">COPY VIEW</button>
+</div>
+</div>
+<aside>
+<small>READ THE DATA IN CONTEXT</small>
+<strong>EVIDENCE, NOT PREDICTIONS</strong>
+<p>Model records are not product sales. Report counts are not incident rates. Energy outlooks are scenarios, not measured future demand.</p>
+<div class="live">
+<i>
+</i>
+<span>VERSIONED SNAPSHOT</span>
+</div>
+</aside>
+</section>
+<details id="changes"><summary>What changed? <span id="changes-summary">Loading comparison…</span></summary><div id="changes-content"></div></details>
+<nav class="section-nav" aria-label="Machine Room sections">
+<a href="#overview">OVERVIEW</a><a href="#proliferation">MODELS</a><a href="#incidents">SECURITY EVIDENCE</a><a href="#footprint">FOOTPRINT</a><a href="#governance">AGENT LAB</a><a href="#evidence">SOURCES</a>
+</nav>
+<section id="pulse" class="pulse">
+<article>
+<small>SELECTED MODEL RECORDS</small>
+<strong id="model-total">—</strong>
+<span id="model-scope">Epoch AI frontier subset</span>
+</article>
+<article>
+<small>SECURITY EVIDENCE RECORDS</small>
+<strong id="incident-total">—</strong>
+<span id="evidence-total-scope">Detailed records load with the evidence section</span>
+</article>
+<article>
+<small>COMPUTE ESTIMATE COVERAGE</small>
+<strong id="compute-coverage">—</strong>
+<span>within selected subset</span>
+</article>
+<article>
+<small>LATEST MODEL YEAR</small>
+<strong id="latest-year">—</strong>
+<span>year-to-date · not a complete product census</span>
+</article>
+</section>
+<section class="audience-guide" aria-label="How to use The Machine Room">
+<article><small>NEW TO THE SUBJECT?</small><strong>Follow the evidence in three steps</strong><p>Start with <a href="#proliferation">model records</a>, compare the <a href="#footprint">physical footprint</a>, then review the <a href="#incidents">reported incidents and research</a>. Every view explains what it can—and cannot—show.</p></article>
+<article><small>RESEARCHER OR SECURITY PRACTITIONER?</small><strong>Inspect assumptions and provenance</strong><p>Filter the <a href="#incidents">security corpus</a>, open the <a href="/agent-governance/">Agent Governance Lab</a> and verify the <a href="#evidence">evidence registry</a>.</p></article>
+</section>
+<details class="glossary"><summary>KEY TERMS</summary><div><p><b>Source record</b><span>One row or item in an upstream dataset. It is not automatically a unique product or deployment.</span></p><p><b>Security evidence</b><span>A mixed collection of reported incidents, vulnerabilities, research findings and policy records.</span></p><p><b>Open weights</b><span>Model parameters are available under some form of public licence; restrictions may still apply.</span></p><p><b>Compute coverage</b><span>The share of selected model records that include a disclosed or estimated training-compute value.</span></p></div></details>
+<section id="proliferation" class="panel">
+<div class="head">
+<div>
+<p class="eyebrow">01 / OBSERVED PROLIFERATION</p>
+<h2>Watch the model field expand</h2>
+</div>
+<p>Each particle is one dated record rendered from the selected Epoch AI dataset view. Source totals, excluded undated records and retrieval times are disclosed below; none of these views is a complete census of products, deployments or fine-tunes.</p>
+</div>
+<p class="plain-language">One dot represents one dated source record—not one deployed AI product. Use the filters to see how the documented field changes.</p>
+<div class="controls">
+<label>DATASET<select id="dataset">
+<option value="frontier">Frontier models</option>
+<option value="notable">Notable models</option>
+<option value="large-scale">Large-scale models</option>
+<option value="all" selected>All documented models</option>
+</select></label>
+<label>YEAR <output id="year-out">2026</output>
+<input id="year" type="range" min="1950" max="2026" value="2026" aria-label="Model documentation year">
+</label>
+<label>DOMAIN<select id="domain">
+<option value="all">All domains</option>
+</select>
+</label>
+<label>ORGANISATION<select id="organization"><option value="all">All organisations</option></select></label>
+<label>COUNTRY<select id="country"><option value="all">All countries</option></select></label>
+<label>ACCESS<select id="access-filter"><option value="all">All access types</option></select></label>
+<label>DISPLAY<select id="display-mode"><option value="cumulative">Cumulative through year</option><option value="annual">Documented in selected year</option></select></label>
+<button id="play">PLAY HISTORY</button>
+</div>
+<p id="model-freshness" class="data-freshness">Loading source dates…</p><div class="selection-summary" id="selection-summary"></div>
+<section id="model-trends" class="dashboard-trends" aria-labelledby="trend-heading"><h3 id="trend-heading">How is the documented model field changing?</h3><p>Annual model records using the dataset and category filters above.</p><div class="dashboard-tools"><label for="trend-group">Compare<select id="trend-group"><option value="total">All matching records</option><option value="organization">Organisations · top four</option><option value="country">Countries · top four</option><option value="access">Access types · top four</option></select></label><label for="trend-window">Period<select id="trend-window"><option value="10">Last ten years to selected year</option><option value="all">All years to selected year</option></select></label></div><div id="trend-chart" class="dashboard-scroll" tabindex="0" aria-label="Annual model chart; exact values available below"></div><div id="trend-legend" class="trend-legend"></div><p id="trend-note" aria-live="polite"></p><details><summary>Exact values</summary><div id="trend-table" class="dashboard-scroll" tabindex="0"></div></details></section>
+<div class="galaxy-layout">
+<article class="galaxy">
+<canvas id="galaxy" aria-label="Animated AI model proliferation view">
+</canvas>
+<div class="legend">
+<span>
+<i class="language">
+</i>LANGUAGE</span>
+<span>
+<i class="vision">
+</i>VISION</span>
+<span>
+<i class="multi">
+</i>MULTIMODAL</span>
+<span>
+<i class="other">
+</i>OTHER</span>
+</div>
+</article>
+<aside>
+<small>SELECTED RECORD</small>
+<h3 id="model-name">Move across the field</h3>
+<p id="model-detail">Hover or touch a particle to inspect its source record.</p>
+<a id="model-source" target="_blank" rel="noopener" hidden>OPEN ORIGINAL SOURCE ↗</a>
+<div id="year-reading" class="reading">
+</div>
+</aside>
+</div>
+<div class="rank-grid">
+<article>
+<small>DOMAINS IN SNAPSHOT</small>
+<div id="domains" class="bars">
+</div>
+</article>
+<article>
+<small>ORGANISATIONS IN SNAPSHOT</small>
+<div id="organisations" class="bars">
+</div>
+</article>
+</div>
+<details class="accessible-data"><summary>OPEN ACCESSIBLE RECORD TABLE</summary><div class="table-wrap"><table><thead><tr><th>Model</th><th>Date</th><th>Organisation</th><th>Country</th><th>Domain</th><th>Access</th><th>Compute</th><th>Estimate confidence</th></tr></thead><tbody id="model-table"></tbody></table></div></details>
+</section>
+<section id="incidents" class="panel incidents">
+<div class="head">
+<div>
+<p class="eyebrow">02 / SECURITY + INCIDENT EVIDENCE</p>
+<h2>AI security evidence — reports and research</h2>
+</div>
+<p>The merged corpus contains reported real-world harms alongside vulnerability disclosures, CVEs, research attacks, red-team findings and policy reports. A record proves inclusion and classification—not that every entry is a confirmed real-world AI incident.</p>
+</div>
+<p id="aiid-note" class="science-freshness" role="status">Direct AIID records load with this section.</p><details class="science-details"><summary>Sources, reuse and coverage</summary><p>AIID incident metadata: Responsible AI Collaborative and contributors. Adapted field selection under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; no article text is reproduced. <a href="https://incidentdatabase.ai/research/snapshots/">Original weekly exports</a> · <a href="data/aiid-direct.json">Adapted dataset and provenance</a>. Inclusion is not independent verification.</p><p>The historical registry and direct AIID export have different coverage. Their combined counts are not a trend in real-world incidence. <a href="https://oecd.ai/en/incidents">OECD: consult current reports directly</a>; direct OECD import is not enabled pending export and reuse checks.</p></details><div class="incident-layout">
+<article>
+<canvas id="incident-chart">
+</canvas>
+<div class="chart-key">ANNUAL RECORD COUNT · FILTERED REVIEWED SUBSET</div><p id="incident-freshness" class="science-freshness"></p><details class="science-details"><summary>Accessible filtered yearly counts</summary><div id="incident-count-table"></div></details>
+</article>
+<aside>
+<div class="incident-controls">
+<label>YEAR<select id="incident-year"><option value="all">All incident years</option></select></label>
+<label>SOURCE-REPORTED SEVERITY<select id="severity">
+<option value="all">All severities</option>
+</select></label>
+<label>SOURCE CORPUS<select id="corpus"><option value="all">All source corpora</option></select></label>
+<label>EVIDENCE CLASS<select id="incident-tier"><option value="all">All evidence classes</option></select></label>
+<label class="incident-search">SEARCH<input id="incident-search" placeholder="Search upstream-reviewed titles" aria-label="Search reviewed security evidence titles"></label>
+<button id="incident-export">EXPORT FILTERED CSV</button>
+</div>
+<div class="coverage-warning"><b>CORPUS RECORDS ≠ CONFIRMED REAL-WORLD INCIDENTS</b><span id="incident-coverage"></span></div>
+<div id="incident-list" class="incident-list">
+</div>
+</aside>
+</div>
+</section>
+<section id="footprint" class="panel footprint">
+<div class="head"><div><p class="eyebrow">03 / CAPABILITY + PHYSICAL FOOTPRINT</p><h2>Intelligence has a material substrate</h2></div><p>Capability evidence and infrastructure demand are kept separate. These IEA values describe global data-centre electricity consumption—not generation supplied to data centres and not electricity attributable entirely to AI.</p></div>
+<p class="plain-language">AI runs in physical data centres. These figures cover electricity used by all data centres, not AI alone; future values are projections.</p>
+<div class="footprint-grid">
+<article><small>ESTIMATED · 2024 · IEA 2025</small><strong id="energy-2024">—</strong><span>global data-centre electricity consumption</span></article>
+<article><small>IEA 2025 BASE CASE · 2030</small><strong id="energy-2030">—</strong><span>projected electricity demand</span></article>
+<article><small>IEA 2025 BASE CASE · 2035</small><strong id="energy-2035">—</strong><span>projected electricity demand</span></article>
+<article class="capability-link"><small>CAPABILITY EVIDENCE</small><strong>50+ benchmarks</strong><span>External benchmark scores remain separate from model counts.</span><a href="https://epoch.ai/benchmarks" target="_blank" rel="noopener">OPEN EPOCH BENCHMARK HUB ↗</a></article>
+</div>
+<div class="footprint-note" id="footprint-note"></div>
+</section>
+<section id="reading-guide" class="panel"><h2>What do these numbers mean?</h2><div class="science-cases">
+<article><h3>Listed does not mean available</h3><p>Some models are not publicly released. Dates show when they were documented; countries refer to their organisations, not where the models are used.</p></article>
+<article><h3>Missing data does not mean zero</h3><p>A hollow dot means training compute is unknown. Dot positions are decorative. Shared model weights do not automatically mean open-source.</p></article>
+<article><h3>Confidence is not a safety rating</h3><p>Confidence describes how certain a resource estimate is—not whether a model is accurate, reliable or safe.</p></article>
+<article><h3>Reports are not unique events</h3><p>Several reports can describe one event. Severity labels differ between sources. A listed report is not independent verification.</p></article></div>
+<details class="science-details"><summary>Counting rules, energy and sources</summary>
+<p><strong>Model counts:</strong> This research dataset is not market share. A model can belong to several groups, so group totals may overlap. Source organisation names are retained; ambiguous groups are not split. Open-weight percentages exclude records with unknown accessibility.</p>
+<p><strong>Compute labels:</strong> “Frontier” means top-ten training compute at release; “large-scale” means at least 10²³ FLOP. Neither ranks capability. Epoch confidence uses the least certain resource estimate; approximate 90% uncertainty factors are 3, 10 and 31 for Confident, Likely and Speculative. <a href="https://epoch.ai/data/ai-models-documentation/downloads">Definitions</a> · <a href="https://epoch.ai/data/ai-models-documentation/estimation">Estimation method</a></p>
+<p><strong>Reports:</strong> Linked AIID duplicates are merged, but other overlap may remain. Evidence labels follow local rules; “reviewed” describes the source’s process, not our verification.</p>
+<p><strong>Energy:</strong> IEA figures cover all data centres, not just AI. The 2024 figure is an estimate; later values are scenarios, not promises. Training compute is not electricity use, and electricity alone does not measure the full environmental footprint. <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">IEA assumptions</a></p>
+<p><strong>Comparisons and updates:</strong> Test results depend on the task, tools and test setup. More compute does not automatically mean better performance. Downloads record their sources and generation details; reproducing an older result requires the original source files.</p></details></section>
+<section id="governance" class="panel"><p class="eyebrow">04 / RELATED LEARNING</p><h2>Explore AI concepts and controls</h2><div class="lab-links"><a href="/agent-governance/">Agent Governance Lab →</a><a href="/agent-governance/control-lost/">Intelligence, consciousness and autonomy →</a></div></section>
+<section id="evidence" class="panel evidence">
+<div class="head">
+<div>
+<p class="eyebrow">05 / EVIDENCE REGISTRY</p>
+<h2>Every number keeps its provenance</h2>
+</div>
+<div class="export-actions"><button id="model-export">EXPORT MODEL VIEW CSV</button><button id="download" aria-describedby="base-download-note">DOWNLOAD BASE DATA JSON</button><a class="script-download" href="reproduce/ingest.py" download>BASE DATA SCRIPT</a></div>
+<p id="base-download-note">The base download contains model records and source context, not the complete live dashboard. Security records, direct AIID additions, regional energy data and service reports load separately.</p>
+<details><summary>Additional datasets and scripts</summary><ul><li><a href="data/incidents-reviewed-v2.json">Historical security records</a> + <a href="data/aiid-direct.json">direct AIID records and attribution</a> · <a href="aiid-merge.js">merge rules</a> · <a href="reproduce/aiid_import.py">AIID import script</a></li><li><a href="data/energy-regions.json">Regional electricity data and provenance</a></li><li><a href="data/dashboard-changes.json">Dataset changes and source versions</a> · <a href="reproduce/dashboard_history.py">comparison script</a></li></ul><p>Keep each dataset’s attribution and licence. Provider status is a separate, time-sensitive service feed; it is not included in these evidence downloads.</p></details>
+</div>
+<p class="plain-language">This registry lets you verify the original sources, licences, retrieval dates and transformations behind the displayed numbers.</p>
+<details class="science-details" id="source-registry"><summary>Open sources, licences and retrieval details</summary><div id="sources" class="sources"></div></details>
+<div class="limits">
+<article>
+<b>OBSERVED</b>
+<p>Documented model records, declared metadata and structured incident entries.</p>
+</article>
+<article>
+<b>DERIVED</b>
+<p>Counts, annual totals, coverage shares and deterministic filter results.</p>
+</article>
+
+<article>
+<b>NOT CLAIMED</b>
+<p>Consciousness, intent, takeover probability, complete market coverage or causal attribution from temporal coincidence.</p>
+</article>
+</div>
+</section>
+</main>
+<footer>
+<span>THE MACHINE ROOM · VERSION 2.4.1 · REVIEWED 2026-09-09 · SEBASTIEN SPIESS · SWITZERLAND</span>
+<span>
+<a href="/about/">METHODS</a> · <a href="https://sebastienspiess.ch/contact/">CONTACT</a>
+</span>
+</footer>
+<link rel="stylesheet" href="science-v23.css?v=20260909-compact2">
+<script src="aiid-merge.js?v=1"></script>
+<script src="dashboard.js?v=2.4.1"></script>
+<script src="app.js?v=20261027-performance">
+</script>
+<script src="status-view.js?v=dashboard1"></script><script src="operations-energy.js?v=dashboard1"></script>
+
+
+<link rel="stylesheet" href="/assets/interface-readability-v1.css?v=20260907-1">
+<p class="dataset-reuse-note"><a href="https://sebastienspiess.ch/data-licenses/2026-10-27/#machine-room">Data licences and reuse conditions</a></p>
+<script defer data-view="machine" src="/assets/desk-model-bc85acea7791.js"></script><script defer data-desk="model" src="/assets/orbit-desks-678953138679.js"></script><script defer src="/assets/interface-de.js"></script>
+</body>
+</html>

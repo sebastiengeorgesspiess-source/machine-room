@@ -1,5 +1,11 @@
 # The Machine Room · 2.4.1
 
+## Browser interface · 24 December 2026
+
+Switch between six topics, compare two models side by side, and see which measurements are available for both.
+
+See the [interface code and integration notes](interface/README.md) or [open the website](https://sebastienspiess.ch/machine-room/). This source update is separate from the dated research releases below. It does not include a dataset or change the archived methodology.
+
 ## How should provider observations be compared?
 
 The provider view records observations at their sampling times. The model dashboard groups entries by year. A missing calendar year and a partial current year both need to remain visible when interpreting the trend.
