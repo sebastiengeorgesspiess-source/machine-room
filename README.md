@@ -1,5 +1,11 @@
 # The Machine Room · 2.4.1
 
+## Provider status · 28 December 2026
+
+[Compare providers](https://sebastienspiess.ch/machine-room/providers/) · [Source readers and offline checks](providers/)
+
+Check what Mistral, xAI and AWS Bedrock report publicly. The readers use the providers’ own feeds. A service notification and a model release answer different questions. The model catalogue has its own reporting date.
+
 ## Browser interface · 24 December 2026
 
 Switch between six topics, compare two models side by side, and see which measurements are available for both.

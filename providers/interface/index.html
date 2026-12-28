@@ -1,0 +1,376 @@
+<!doctype html>
+<html data-orbit="dashboard" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Provider Operations Observatory | The Machine Room</title>
+<meta name="description" content="Official public AI-provider status, 30-day published incident evidence and a transparent synthetic telemetry laboratory within The Machine Room.">
+
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="/commissions/static/dev-lab.css?v=20260903-2">
+<link rel="stylesheet" href="styles.css?v=20260904-1">
+<link rel="stylesheet" href="/assets/global-nav-v1.css?v=mobile-20261016-3">
+
+<meta property="og:type" content="website">
+
+<meta property="og:title" content="AI Provider Operations Observatory | The Machine Room">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta property="og:description" content="Official public AI-provider status, 30-day published incident evidence and a transparent synthetic telemetry laboratory within The Machine Room.">
+<link rel="stylesheet" href="/assets/orbit-pages-93deb35c5001.css"><link rel="stylesheet" href="/assets/orbit-access-0efd4e3335609f.css"><link rel="stylesheet" href="/assets/readability-6ed22485951d.css">
+<meta property="og:url" content="https://sebastienspiess.ch/machine-room/providers/">
+<meta name="twitter:title" content="AI Provider Operations Observatory | The Machine Room">
+<meta name="twitter:description" content="Official public AI-provider status, 30-day published incident evidence and a transparent synthetic telemetry laboratory within The Machine Room.">
+<meta property="og:image" content="https://sebastienspiess.ch/assets/project-art/post-02-machine-room.webp">
+<meta name="twitter:image" content="https://sebastienspiess.ch/assets/project-art/post-02-machine-room.webp">
+<link rel="canonical" href="https://sebastienspiess.ch/machine-room/providers/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://sebastienspiess.ch/machine-room/providers/", "name": "AI Provider Operations Observatory | The Machine Room", "description": "Official public AI-provider status, 30-day published incident evidence and a transparent synthetic telemetry laboratory within The Machine Room.", "image": "https://sebastienspiess.ch/assets/project-art/post-02-machine-room.webp", "isPartOf": {"@type": "WebSite", "name": "Sebastien Spiess · Data Observatories", "url": "https://sebastienspiess.ch/"}}</script>
+<meta name="application-name" data-ss-network="v1" content="Data Observatories">
+<link rel="stylesheet" href="pairs-fb11b6f85b53.css"></head>
+<body data-observatory="commission">
+<div class="status-ribbon">THE MACHINE ROOM · PROVIDER OPERATIONS MODULE v1.0 · PUBLIC STATUS + 30-DAY INCIDENT EVIDENCE + SYNTHETIC TELEMETRY LAB</div>
+<header class="shell dev-top">
+<a class="brand" href="/">SEBASTIEN SPIESS</a>
+<a href="/machine-room/">← THE MACHINE ROOM</a>
+<a href="#methods">METHODS</a>
+<a href="/contact/">CONTACT</a>
+</header>
+<main id="main-content">
+<section class="shell hero">
+<div>
+<span class="ey">MODULE 02 · AI PROVIDER OPERATIONS</span>
+<h1>Observe the model as a system.</h1>
+<p class="lead">See current public provider condition, inspect 30 days of published incident history, then replay a synthetic AI service to learn how tokens, latency, errors, drift and infrastructure pressure move together.</p>
+</div>
+<aside class="boundary">
+<b>SCIENTIFIC BOUNDARY</b>
+<h2>Drift is evidence of change, not proof of failure.</h2>
+<p>A distribution can move while quality remains acceptable; quality can fail without obvious input drift. Detection starts an investigation—it does not finish one.</p>
+</aside>
+</section>
+<nav class="local-nav" aria-label="Provider operations sections">
+<a href="#live">00 · LIVE PROVIDERS</a>
+<a href="#observe">01 · OBSERVE</a>
+<a href="#diagnose">02 · DIAGNOSE</a>
+<a href="#methods">03 · METHODS</a>
+<a href="#promotion">04 · MEASUREMENT ROADMAP</a>
+</nav>
+<section class="section shell" id="live">
+<div class="section-head">
+<div>
+<span class="ey">MULTI-PROVIDER WATCH · OFFICIAL PUBLIC SOURCES</span>
+<h2>Compare two AI providers.</h2>
+</div>
+<p>See what each provider reported, when it was checked and where the record has gaps.</p>
+</div>
+<div class="provider-summary panel" id="providerSummary" aria-live="polite"><div><small>PROVIDERS REGISTERED</small><strong>11</strong></div><div><small>LIVE OBSERVATION</small><strong>CONNECTING</strong></div><div><small>OBSERVATION TIME</small><strong>—</strong></div><p>Provider status is aggregate public evidence—not a benchmark, an SLA measurement or proof that a specific account, region or model works.</p></div>
+<section id="pair" aria-labelledby="pairHeading">
+<h3 id="pairHeading">Public status · 30 days</h3><p id="pairTime" aria-live="polite">Checking the sources…</p>
+<div class="pair-grid"><div class="pair-side"><select aria-label="First provider" id="pairA"></select><div id="pairLeft" aria-live="polite"></div></div>
+<div class="pair-side"><select aria-label="Second provider" id="pairB"></select><div id="pairRight" aria-live="polite"></div></div></div>
+<p id="pairPeriod"></p><p class="pair-caption">Each bar represents one day. Amber indicates a reported disruption. Mint means no disruption was found in the available evidence. Grey marks days without a clear reading. Coverage varies by provider. These checks cannot establish uptime.</p>
+</section>
+<details class="pair-fold"><summary>30-day evidence matrix and incident reports</summary>
+<section class="history-command panel" aria-labelledby="historyTitle">
+<div class="history-head">
+<div><span class="ey">30-DAY PUBLISHED INCIDENT VIEW</span><h3 id="historyTitle">Where did providers report disruption?</h3></div>
+<p id="historyBoundary">Loading official incident histories. Empty cells will never be presented as measured uptime.</p>
+</div>
+<div class="history-kpis" id="historyKpis" aria-live="polite"><div><small>HISTORY COVERAGE</small><strong>CONNECTING</strong></div><div><small>PUBLISHED INCIDENTS</small><strong>—</strong></div><div><small>INCIDENT-HOURS</small><strong>—</strong></div><div><small>AFFECTED PROVIDER-DAYS</small><strong>—</strong></div></div>
+<div class="history-visuals">
+<article class="history-panel"><div class="panel-head"><div><span class="ey">DAILY PULSE</span><h4>Published incident activity</h4></div><span class="micro">30 DAYS · UTC</span></div><div class="history-bars" id="historyBars" role="img" aria-label="Daily published incident activity over the last 30 days"></div><div class="history-axis"><span id="historyStart">—</span><span>OLDER → NOW</span><span id="historyEnd">—</span></div></article>
+<article class="history-panel state-panel"><div class="panel-head"><div><span class="ey">CURRENT PUBLIC STATE</span><h4>Provider condition now</h4></div></div><div class="state-overview"><div class="status-donut" id="statusDonut"><strong>—</strong><span>observed</span></div><div class="state-legend" id="stateLegend"></div></div></article>
+</div>
+<article class="history-matrix-panel"><div class="panel-head"><div><span class="ey">PROVIDER × DAY</span><h4>Thirty-day evidence matrix</h4></div><span class="micro">GREEN = NO MATCHING PUBLISHED INCIDENT · BLUE = OUR ARCHIVED CHECK · GREY = NO HISTORY</span></div><div class="history-matrix" id="historyMatrix"></div></article>
+<article class="incident-ledger"><div class="panel-head"><div><span class="ey">RECENT PUBLISHED EVENTS</span><h4>What changed, for whom and for how long?</h4></div></div><div id="incidentLedger" class="incident-list"><p>Retrieving official incident records…</p></div></article>
+</section>
+</details><details class="pair-fold"><summary>All providers and source details</summary><div class="provider-filters" role="group" aria-label="Filter providers"><button class="button provider-filter active" data-group="all">ALL PROVIDERS</button><button class="button provider-filter" data-group="direct">MODEL APIs</button><button class="button provider-filter" data-group="cloud">CLOUD PLATFORMS</button><button class="button provider-filter" data-group="infrastructure">OPEN MODEL INFRASTRUCTURE</button></div>
+<div class="provider-grid" id="providerGrid" aria-live="polite">
+<article class="provider-card loading-provider">
+<span>CONNECTING</span>
+<h3>Retrieving official provider status…</h3>
+</article>
+</div>
+</details><details class="pair-fold"><summary>Measurement limits and planned checks</summary><div class="live-boundary">
+<div>
+<b>LEVEL 1 · PUBLIC AVAILABILITY</b>
+<span>Live now · official status and incident information · provider-defined scope</span>
+</div>
+<div>
+<b>LEVEL 2 · CONTROLLED COMPARISON</b>
+<span>Not configured · fixed prompts sent from our collector · measures only our calls</span>
+</div>
+<div>
+<b>LEVEL 3 · INTERNAL TELEMETRY</b>
+<span>Unavailable for third-party providers · requires their private logs and infrastructure</span>
+</div>
+</div>
+<article class="panel collector-plan">
+<span class="ey">CONTROLLED PROVIDER BENCHMARK · ARCHITECTURE READY</span>
+<h3>The next layer measures equivalent requests—not provider internals.</h3>
+<p>A governed server-side collector can submit the same versioned, non-personal probe set to selected providers. It would record the requested model identifier, response model identifier, input/output tokens, time to first token, total duration, error class and task-specific evaluation. Keys remain server-side; raw outputs need an explicit retention and review policy.</p>
+<div class="collector-fields">
+<span>MODEL + VERSION</span>
+<span>TOKEN USAGE</span>
+<span>TTFT + DURATION</span>
+<span>ERROR CODE</span>
+<span>PROBE HASH</span>
+<span>EVALUATION VERSION</span>
+</div>
+</article>
+<div class="coverage-matrix">
+<article class="panel"><b>WHAT WE CAN COMPARE NOW</b><h3>Published operational condition</h3><p>Whether an official public page reports an incident, degradation or outage—and when that page was observed.</p></article>
+<article class="panel"><b>WHAT PROBES COULD COMPARE</b><h3>Our own measured experience</h3><p>Latency, tokens, errors, stability and task evaluation for identical controlled requests from a declared location.</p></article>
+<article class="panel"><b>WHAT WE CANNOT CLAIM</b><h3>Provider-wide performance</h3><p>Public status cannot reveal total traffic, fleet-wide GPU load, private safety flags, global token use, hidden model changes or every customer impact.</p></article>
+</div>
+</details></section>
+<section class="section shell" id="observe">
+<div class="section-head">
+<div>
+<span class="ey">LIVE SYNTHETIC REPLAY</span>
+<h2>Change the traffic. Watch the evidence move.</h2>
+</div>
+<p>Select a preset, then run or step through one observation window at a time. Every value is generated locally from a fixed seed, so the same scenario is reproducible.</p>
+</div>
+<div class="control-panel panel">
+<div class="controls preset-controls" role="group" aria-label="Traffic presets">
+<button class="button preset active" data-scenario="stable">STABLE BASELINE</button>
+<button class="button preset" data-scenario="topic">TOPIC SHIFT</button>
+<button class="button preset" data-scenario="latency">LATENCY INCIDENT</button>
+<button class="button preset" data-scenario="degraded">DEGRADED RELEASE</button>
+</div>
+<div class="controls run-controls">
+<button class="button" id="run">▶ RUN REPLAY</button>
+<button class="button" id="step">STEP +1</button>
+<button class="button amber" id="reset">RESET</button>
+<label>ROLLING WINDOW<select id="window">
+<option>20</option>
+<option selected>40</option>
+<option>60</option>
+</select>
+</label>
+</div>
+<p class="scenario-copy" id="scenarioCopy">
+</p>
+</div>
+<div class="metric-grid observatory-metrics" aria-live="polite">
+<article class="metric">
+<small>INPUT + OUTPUT TOKENS / REQUEST</small>
+<strong id="mTokens">—</strong>
+<span id="mTokensCi">95% CI —</span>
+</article>
+<article class="metric">
+<small>P95 END-TO-END LATENCY</small>
+<strong id="mLatency">—</strong>
+<span id="mLatencyDetail">TTFT —</span>
+</article>
+<article class="metric">
+<small>ERROR RATE</small>
+<strong id="mErrors">—</strong>
+<span id="mErrorsCi">Wilson 95% CI —</span>
+</article>
+<article class="metric">
+<small>INPUT DISTRIBUTION DRIFT · PSI</small>
+<strong id="mDrift">—</strong>
+<span id="mDriftState">Collecting baseline</span>
+</article>
+<article class="metric">
+<small>EMBEDDING CENTROID MOVEMENT</small>
+<strong id="mEmbed">—</strong>
+<span>Cosine distance to reference</span>
+</article>
+<article class="metric">
+<small>SYNTHETIC VALIDATION SCORE</small>
+<strong id="mQuality">—</strong>
+<span>Held-out labelled sample</span>
+</article>
+<article class="metric">
+<small>ACCELERATOR LOAD</small>
+<strong id="mLoad">—</strong>
+<span id="mQueue">Queue depth —</span>
+</article>
+<article class="metric">
+<small>OBSERVATION WINDOW</small>
+<strong id="mWindow">0</strong>
+<span>Requests represented</span>
+</article>
+</div>
+<div class="signal-grid">
+<article class="panel chart-panel">
+<div class="panel-head">
+<div>
+<span class="ey">TIME SERIES</span>
+<h3>Latency and token demand</h3>
+</div>
+<div class="legend">
+<span>
+<i class="tokens">
+</i>tokens</span>
+<span>
+<i class="latency">
+</i>latency</span>
+</div>
+</div>
+<svg id="timeChart" viewBox="0 0 720 270" role="img" aria-label="Rolling token and latency time series">
+</svg>
+</article>
+<article class="panel chart-panel">
+<div class="panel-head">
+<div>
+<span class="ey">INPUT SPACE</span>
+<h3>Embedding movement</h3>
+</div>
+<div class="legend">
+<span>
+<i class="reference">
+</i>reference</span>
+<span>
+<i class="current">
+</i>current</span>
+</div>
+</div>
+<svg id="embeddingChart" viewBox="0 0 440 270" role="img" aria-label="Reference and current synthetic embedding positions">
+</svg>
+</article>
+<article class="panel chart-panel distribution">
+<div class="panel-head">
+<div>
+<span class="ey">TOKEN DISTRIBUTION</span>
+<h3>Prompt-length buckets</h3>
+</div>
+<span class="micro">REFERENCE VS CURRENT</span>
+</div>
+<div id="tokenHistogram" class="histogram" role="img" aria-label="Reference and current prompt token histogram">
+</div>
+</article>
+<article class="panel chart-panel">
+<div class="panel-head">
+<div>
+<span class="ey">INFRASTRUCTURE</span>
+<h3>Load and queue pressure</h3>
+</div>
+</div>
+<div class="load-visual">
+<div class="gauge">
+<span id="gaugeFill">
+</span>
+<b id="gaugeText">0%</b>
+</div>
+<div class="queue" id="queueBlocks">
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="section shell" id="diagnose">
+<div class="section-head">
+<div>
+<span class="ey">DIAGNOSTIC LAYER</span>
+<h2>What changed—and what can you conclude?</h2>
+</div>
+<p>The diagnostic combines signals without collapsing them into a misleading composite score.</p>
+</div>
+<article class="diagnostic panel" id="diagnostic">
+<span class="diagnostic-state" id="diagnosticState">ESTABLISHING REFERENCE</span>
+<h3 id="diagnosticTitle">Run the replay to build an observation window.</h3>
+<p id="diagnosticText">A minimum sample is needed before a distribution comparison or error interval is useful.</p>
+<div class="diagnostic-grid" id="diagnosticGrid">
+</div>
+</article>
+<article class="panel trace-panel">
+<div class="panel-head">
+<div>
+<span class="ey">RECENT AGGREGATED WINDOWS</span>
+<h3>Telemetry ledger</h3>
+</div>
+<span class="micro">NO PROMPTS OR USER CONTENT</span>
+</div>
+<div class="trace-table" id="traceTable">
+</div>
+</article>
+</section>
+<section class="section shell" id="methods">
+<div class="section-head">
+<div>
+<span class="ey">METHODS &amp; INTERPRETATION</span>
+<h2>Five signals. Five different questions.</h2>
+</div>
+<p>Operational observability becomes scientific only when the reference, statistic, threshold, uncertainty and limits are explicit.</p>
+</div>
+<div class="method-grid">
+<article class="panel">
+<b>TOKEN USE</b>
+<h3>How much model work is requested?</h3>
+<p>Input and output tokens describe volume and cost pressure. They do not measure answer quality. The mean is shown with a normal-approximation confidence interval for this teaching replay.</p>
+</article>
+<article class="panel">
+<b>LATENCY</b>
+<h3>How long does the user wait?</h3>
+<p>P95 exposes slow-tail behaviour that an average can hide. Time to first token and end-to-end duration answer different interaction questions.</p>
+</article>
+<article class="panel">
+<b>PSI DRIFT</b>
+<h3>Has a monitored distribution moved?</h3>
+<p>Population Stability Index compares prompt-length buckets with a fixed reference. Thresholds are heuristics and depend on binning, sample size and context.</p>
+</article>
+<article class="panel">
+<b>EMBEDDING MOVEMENT</b>
+<h3>Has semantic position shifted?</h3>
+<p>Cosine distance between synthetic centroids is a compact change indicator. It cannot by itself identify the cause or show that outputs became worse.</p>
+</article>
+<article class="panel">
+<b>VALIDATION</b>
+<h3>Did measured task performance change?</h3>
+<p>A held-out labelled sample is closer to a quality question, but only for the task, population and labels it represents. Production feedback remains necessary.</p>
+</article>
+<article class="panel">
+<b>INFRASTRUCTURE</b>
+<h3>Can the service sustain demand?</h3>
+<p>Load, queue depth and errors distinguish capacity pressure from model or data change. Correlation in this replay is not causal proof.</p>
+</article>
+</div>
+<div class="explain sources">
+<b>REFERENCE ALIGNMENT</b> Metric names and boundaries are informed by the evolving <a href="https://github.com/open-telemetry/semantic-conventions/blob/main/docs/gen-ai/gen-ai-metrics.md" target="_blank" rel="noopener">OpenTelemetry GenAI semantic conventions</a>; monitoring and contextual interpretation align with the <a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/" target="_blank" rel="noopener">NIST AI RMF Measure function</a>. This prototype does not claim certification or standards compliance.</div>
+</section>
+<section class="section shell" id="promotion">
+<div class="section-head">
+<div>
+<span class="ey">MEASUREMENT ROADMAP</span>
+<h2>What would make comparison stronger?</h2>
+</div>
+<p>The public-status module is operational. A future controlled comparison layer requires governed telemetry without exposing prompts, secrets or personal data.</p>
+</div>
+<div class="promotion-grid">
+<article>
+<b>01</b>
+<span>Versioned telemetry schema and OpenTelemetry collector adapter</span>
+</article>
+<article>
+<b>02</b>
+<span>Privacy review, content-capture policy and field-level redaction</span>
+</article>
+<article>
+<b>03</b>
+<span>Validated alerts, SLO ownership and incident response routing</span>
+</article>
+<article>
+<b>04</b>
+<span>Reference-window governance and task-specific quality evaluation</span>
+</article>
+<article>
+<b>05</b>
+<span>Access control, audit trail, retention policy and load testing</span>
+</article>
+</div>
+</section>
+</main>
+<footer class="shell footer">AI Provider Operations Observatory · Version 1.0.0 · Last review 2026-09-04 · A production submodule of <a href="/machine-room/">The Machine Room</a> · Public status + 30-day published incident evidence + browser-local synthetic telemetry replay
+</footer>
+<script src="status.js">
+</script>
+<script src="/assets/orbit-languages-d66b17782d36.js">
+</script>
+<link rel="stylesheet" href="/assets/interface-readability-v1.css?v=20260907-1">
+<script defer src="/assets/source-check-8be66e8c03ff.js" data-project="machine" data-sheet="/assets/source-check-e6f4ed97bcbd.css"></script></body>
+</html>
+
